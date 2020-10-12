@@ -58,3 +58,20 @@
     </StackPanel.Style>
 </StackPanel>
 ```
+
+## Show a button that open plugin view
+```
+<StackPanel Name="PART_ScheckButtonWithJustIcon" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/VzUMVQV.png)
+
+##Show a button advanced that open plugin view
+```
+<StackPanel Name="PART_ScheckButtonWithJustIconAndDetails" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/Io0gfde.png)
+
+## Create a custom button what open plugin view
+```
+<Button Name="PART_ScheckCustomButton">your custom template here</Button>
+```
