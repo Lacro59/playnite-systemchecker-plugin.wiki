@@ -1,0 +1,60 @@
+# Differents resources disponible with DynamicResource
+| Name                       | Type                   | Default       | Description                       |
+| -------------------------- | ---------------------- | ------------- | --------------------------------- |
+| Scheck_HasData             | bool                   | false         | if have data                      |
+| Scheck_IsMinimumOK         | bool                   | false         | if pc has minimin requirement     |
+| Scheck_IsRecommandedOK     | bool                   | false         | if pc has recommanded requirement |
+| Scheck_IsAllOK             | bool                   | false         | if pc has all requirement         |
+
+# Code integration example with options "Custom theme integration"
+
+## Show a element if there is data
+```
+<StackPanel Tag="{DynamicResource Scheck_HasData}">
+    <StackPanel.Style>
+        <Style>
+            <Setter Property="Visibility" Value="Visible" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="False">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </StackPanel.Style>
+</StackPanel>
+```
+
+## Show a element if the plugin is actived
+```
+<StackPanel Tag="{DynamicResource Scheck_HasData}">
+    <StackPanel.Style>
+        <Style>
+            <Setter Property="Visibility" Value="Visible" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="{x:Null}">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </StackPanel.Style>
+</StackPanel>
+```
+
+## Show a element if there is data and the plugin is actived
+```
+<StackPanel Tag="{DynamicResource Scheck_HasData}">
+    <StackPanel.Style>
+        <Style>
+            <Setter Property="Visibility" Value="Visible" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="{x:Null}">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="False">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </StackPanel.Style>
+</StackPanel>
+```
