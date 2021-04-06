@@ -51,7 +51,7 @@ If the item is not enabled in the plugin settings, it is collapsed.
 ```
 <ContentControl x:Name="CSystemChecker_PluginButton" />
 ```
-![](https://i.imgur.com/VzUMVQV.png)
+![](https://i.imgur.com/0f8SUau.png)
 
 ## Custom elements with plugin data
 
