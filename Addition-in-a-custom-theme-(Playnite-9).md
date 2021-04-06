@@ -17,6 +17,9 @@ The _SourceName_ for the plugin is **SystemChecker**
 | CustomOption                   | Type                   | Default       | Description                                                 |
 | ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
 | HasData                        | bool                   | false         | Indicates if the game has data.                             |
+| IsMinimumOK                    | bool                   | false         | Indicates if the game has minimum requirements.             |
+| IsRecommandedOK                | bool                   | false         | Indicates if the game has recommanded requirements.         |
+| IsAllOK                        | bool                   | false         | Indicates if the game has all requirements.                 |
 
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/playnite9/tutorials/extensions/customUiIntegration.html#theme-integration)
 
