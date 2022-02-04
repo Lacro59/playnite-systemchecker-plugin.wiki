@@ -20,6 +20,7 @@ The _SourceName_ for the plugin is **SystemChecker**
 | IsMinimumOK                    | bool                   | false         | Indicates if the game has minimum requirements.             |
 | IsRecommandedOK                | bool                   | false         | Indicates if the game has recommanded requirements.         |
 | IsAllOK                        | bool                   | false         | Indicates if the game has all requirements.                 |
+| RecommandedStorage             | string                 | string.empty  | Formatted storage recommanded                               |
 
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/devel/tutorials/extensions/customUiIntegration.html#theme-integration)
 
